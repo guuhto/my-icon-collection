@@ -30,7 +30,7 @@ Click a cover to open the folder and see all of its images.
 <td align="center" valign="top" width="20%"> <a href="Dark%20Magician%20Girl"><img src="Dark%20Magician%20Girl/Dark_Magician_Girl_Yu_Gi_Oh_Manga_With_My_Melody_Cosplay.jpg" height="130"> <br><b>Dark Magician Girl</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Fami"><img src="Fami/Fami_Chainsaw_Man_Manga_Spiral_Eyes_Plate_Of_Food.jpg" height="130"> <br><b>Fami</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Fran"><img src="Fran/Fran_Tensei_Shitara_Ken_Deshita_Pouting_Black_Cloak_Sword.jpg" height="130"> <br><b>Fran</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Fremy%20Speeddraw"><img src="Fremy%20Speeddraw/Fremy_Speeddraw_Rokka_no_Yuusha_LookingUp_CloseUp_GIF.gif" height="130"> <br><b>Fremy Speeddraw</b></a> <br><sub>1 image</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Fremy%20Speeddraw"><img src=".thumbs/Fremy_Speeddraw.png" height="130"> <br><b>Fremy Speeddraw</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Frieren"><img src="Frieren/Frieren_Sousou_no_Frieren_Cute_Mage_Hat_Closed_Eyes_Forest.jpg" height="130"> <br><b>Frieren</b></a> <br><sub>5 images</sub></td>
 </tr>
 <tr>
@@ -45,12 +45,12 @@ Click a cover to open the folder and see all of its images.
 <td align="center" valign="top" width="20%"> <a href="Joseph%20Ratzinger"><img src="Joseph%20Ratzinger/Joseph_Ratzinger_Priest_At_Lectern_Microphones_1.jpg" height="130"> <br><b>Joseph Ratzinger</b></a> <br><sub>3 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Julia%20Berto"><img src="Julia%20Berto/Juliet_Berto_La_Chinoise_Yvonne_Hat_LookingSide_Portrait.jpg" height="130"> <br><b>Julia Berto</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Juri%20Han"><img src="Juri%20Han/Juri_Han_Street_Fighter_Pouting_Portrait.jpg" height="130"> <br><b>Juri Han</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="KDE%20App%20Launcher%20Arch%20Linux%20Icons"><img src="KDE%20App%20Launcher%20Arch%20Linux%20Icons/Arch_Linux_Logo_Blue.svg" height="130"> <br><b>KDE App Launcher Arch Linux Icons</b></a> <br><sub>4 images</sub></td>
+<td align="center" valign="top" width="20%"> <a href="KDE%20App%20Launcher%20Arch%20Linux%20Icons"><img src=".thumbs/KDE_App_Launcher_Arch_Linux_Icons.png" height="130"> <br><b>KDE App Launcher Arch Linux Icons</b></a> <br><sub>4 images</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"> <a href="Kasane%20Teto"><img src="Kasane%20Teto/Kasane_Teto_UTAU_JoJo_Style_Blue_Flowers.jpg" height="130"> <br><b>Kasane Teto</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Kasuga%20%22Osaka%22%20Ayumu"><img src="Kasuga%20%22Osaka%22%20Ayumu/Osaka_Azumanga_Daioh_Anime_Icon_Red_Background_Axe_Sign.jpg" height="130"> <br><b>Kasuga &quot;Osaka&quot; Ayumu</b></a> <br><sub>4 images</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Kinomoto%20Sakura"><img src="Kinomoto%20Sakura/Kinomoto_Sakura_Cardcaptor_Sakura_Holding_The_Windy_Clow_Card.gif" height="130"> <br><b>Kinomoto Sakura</b></a> <br><sub>1 image</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Kinomoto%20Sakura"><img src=".thumbs/Kinomoto_Sakura.png" height="130"> <br><b>Kinomoto Sakura</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Krysten%20Ritter"><img src="Krysten%20Ritter/Krysten_Ritter_Black_Hair_Woman_Event_Tank_Top.jpg" height="130"> <br><b>Krysten Ritter</b></a> <br><sub>6 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Kuonji%20Alice"><img src="Kuonji%20Alice/Kuonji_Alice_Mahoutsukai_no_Yoru_Fanart_Penguin_Suit_Crescent_Moon_Blue_Bird.jpg" height="130"> <br><b>Kuonji Alice</b></a> <br><sub>8 images</sub></td>
 </tr>
@@ -69,7 +69,7 @@ Click a cover to open the folder and see all of its images.
 <td align="center" valign="top" width="20%"> <a href="Musume%20Ika"><img src="Musume%20Ika/Musume_Ika_Shinryaku_Ika_Musume_Fanart_Soft_Artstyle_Looking_Back.jpg" height="130"> <br><b>Musume Ika</b></a> <br><sub>6 images</sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="20%"> <a href="Neco%20Arc"><img src="Neco%20Arc/Neco_Arc_Chaos_Melty_Blood_Thinking_Smug_Animation.gif" height="130"> <br><b>Neco Arc</b></a> <br><sub>3 images</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Neco%20Arc"><img src=".thumbs/Neco_Arc.png" height="130"> <br><b>Neco Arc</b></a> <br><sub>3 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="OS-tans"><img src="OS-tans/Linux_Tan.jpg" height="130"> <br><b>OS-tans</b></a> <br><sub>4 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Osaki%20Nana"><img src="Osaki%20Nana/Nana_Osaki_NANA_Anime_Manga_Punk_Style.jpg" height="130"> <br><b>Osaki Nana</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Oshino%20Shinobu"><img src="Oshino%20Shinobu/Shinobu_Oshino_Monogatari_Series_MAGA_Hat.jpg" height="130"> <br><b>Oshino Shinobu</b></a> <br><sub>1 image</sub></td>
@@ -84,7 +84,7 @@ Click a cover to open the folder and see all of its images.
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"> <a href="Sakura%20Nene"><img src="Sakura%20Nene/Sakura_Nene_New_Game_Anime_Angry_Expression_C_Programming_Meme.jpg" height="130"> <br><b>Sakura Nene</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Sakurasawa%20Sumi"><img src="Sakurasawa%20Sumi/Sakurasawa_Sumi_Rent_A_Girlfriend_Glass_Touch_GIF.gif" height="130"> <br><b>Sakurasawa Sumi</b></a> <br><sub>1 image</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Sakurasawa%20Sumi"><img src=".thumbs/Sakurasawa_Sumi.png" height="130"> <br><b>Sakurasawa Sumi</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Sam%20Hyde"><img src="Sam%20Hyde/Sam_Hyde_MDE_Anime_Edit.jpg" height="130"> <br><b>Sam Hyde</b></a> <br><sub>5 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Saya"><img src="Saya/Saya_Saya_no_Uta_Blue_Dress_Smiling_Portrait.jpg" height="130"> <br><b>Saya</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Shalltear%20Bloodfallen"><img src="Shalltear%20Bloodfallen/Shalltear_Bloodfallen_Overlord_Portrait_Surprised_Hand_On_Mouth.jpg" height="130"> <br><b>Shalltear Bloodfallen</b></a> <br><sub>2 images</sub></td>
@@ -98,7 +98,7 @@ Click a cover to open the folder and see all of its images.
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"> <a href="Tezuka%20Rin"><img src="Tezuka%20Rin/Tezuka_Rin_Katawa_Shoujo_Portrait_Neutral_Expression.jpg" height="130"> <br><b>Tezuka Rin</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Tohru"><img src="Tohru/Tohru_Miss_Kobayashi_s_Dragon_Maid_Dragon_Eyes_Closeup.gif" height="130"> <br><b>Tohru</b></a> <br><sub>1 image</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Tohru"><img src=".thumbs/Tohru.png" height="130"> <br><b>Tohru</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Unidentified"><img src="Unidentified/3D_Girl_Headphones_Black_Bangs.jpg" height="130"> <br><b>Unidentified</b></a> <br><sub>71 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Valkyrie"><img src="Valkyrie/Valkyrie_Valkyrie_no_Bouken_Full_Body_Sword_Shield_White_Background.jpg" height="130"> <br><b>Valkyrie</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Wallace%20and%20Gromit"><img src="Wallace%20and%20Gromit/Gromit_Wallace_And_Gromit_Reading_Pluto_Eating_Cereal.jpg" height="130"> <br><b>Wallace and Gromit</b></a> <br><sub>1 image</sub></td>
