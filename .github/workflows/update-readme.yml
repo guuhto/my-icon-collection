@@ -1,0 +1,48 @@
+# Regenerates the gallery READMEs whenever the collection changes.
+#
+# Trigger: any push to main, or a manual run from the Actions tab.
+# Result:  if the generated READMEs differ from what is committed, the
+#          workflow commits them back as github-actions[bot].
+#
+# Commits made with the default GITHUB_TOKEN do not trigger new workflow runs,
+# so the bot's own commit can't cause an infinite loop.
+
+name: Update README
+
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - '**/README.md'        # pushes that only touch READMEs don't need a rebuild
+  workflow_dispatch:           # "Run workflow" button in the Actions tab
+
+permissions:
+  contents: write              # needed to push the regenerated READMEs
+
+concurrency:                   # if two pushes land close together, keep only the latest run
+  group: update-readme
+  cancel-in-progress: true
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1       # history isn't needed, only the current files
+
+      - name: Generate READMEs
+        run: bash scripts/update-readme.sh
+
+      - name: Commit changes (if any)
+        run: |
+          if git diff --quiet; then
+            echo "READMEs are already up to date."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- '*README.md'
+          git commit -m "docs: regenerate README gallery [skip ci]"
+          git push
