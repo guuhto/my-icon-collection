@@ -1,8 +1,8 @@
 # Regenerates the gallery READMEs whenever the collection changes.
 #
 # Trigger: any push to main, or a manual run from the Actions tab.
-# Result:  if the generated READMEs differ from what is committed, the
-#          workflow commits them back as github-actions[bot].
+# Result:  if the generated READMEs or cover thumbnails (.thumbs/) differ from
+#          what is committed, the workflow commits them back as github-actions[bot].
 #
 # Commits made with the default GITHUB_TOKEN do not trigger new workflow runs,
 # so the bot's own commit can't cause an infinite loop.
@@ -13,7 +13,8 @@ on:
   push:
     branches: [main]
     paths-ignore:
-      - '**/README.md'        # pushes that only touch READMEs don't need a rebuild
+      - '**/README.md'        # pushes that only touch generated files
+      - '.thumbs/**'          # don't need a rebuild
   workflow_dispatch:           # "Run workflow" button in the Actions tab
 
 permissions:
@@ -32,17 +33,23 @@ jobs:
         with:
           fetch-depth: 1       # history isn't needed, only the current files
 
+      - name: Install ImageMagick (static covers for GIF-only folders)
+        run: |
+          command -v convert >/dev/null || command -v magick >/dev/null || \
+            (sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick)
+
       - name: Generate READMEs
         run: bash scripts/update-readme.sh
 
       - name: Commit changes (if any)
         run: |
-          if git diff --quiet; then
+          git add -A -- '*README.md'
+          git add -A -- .thumbs 2>/dev/null || true   # folder may not exist yet
+          if git diff --cached --quiet; then
             echo "READMEs are already up to date."
             exit 0
           fi
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A -- '*README.md'
           git commit -m "docs: regenerate README gallery [skip ci]"
           git push
