@@ -45,11 +45,11 @@ Click a cover to open the folder and see all of its images.
 <td align="center" valign="top" width="20%"> <a href="Joseph%20Ratzinger"><img src="Joseph%20Ratzinger/Joseph_Ratzinger_Priest_At_Lectern_Microphones_1.jpg" height="130"> <br><b>Joseph Ratzinger</b></a> <br><sub>3 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Julia%20Berto"><img src="Julia%20Berto/Juliet_Berto_La_Chinoise_Yvonne_Hat_LookingSide_Portrait.jpg" height="130"> <br><b>Julia Berto</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Juri%20Han"><img src="Juri%20Han/Juri_Han_Street_Fighter_Pouting_Portrait.jpg" height="130"> <br><b>Juri Han</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Kasane%20Teto"><img src="Kasane%20Teto/Kasane_Teto_UTAU_JoJo_Style_Blue_Flowers.jpg" height="130"> <br><b>Kasane Teto</b></a> <br><sub>2 images</sub></td>
+<td align="center" valign="top" width="20%"> <a href="KDE%20App%20Launcher%20Arch%20Linux%20Icons"><img src=".thumbs/KDE_App_Launcher_Arch_Linux_Icons.png" height="130"> <br><b>KDE App Launcher Arch Linux Icons</b></a> <br><sub>4 images</sub></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="20%"> <a href="Kasane%20Teto"><img src="Kasane%20Teto/Kasane_Teto_UTAU_JoJo_Style_Blue_Flowers.jpg" height="130"> <br><b>Kasane Teto</b></a> <br><sub>2 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Kasuga%20%22Osaka%22%20Ayumu"><img src="Kasuga%20%22Osaka%22%20Ayumu/Osaka_Azumanga_Daioh_Anime_Icon_Red_Background_Axe_Sign.jpg" height="130"> <br><b>Kasuga &quot;Osaka&quot; Ayumu</b></a> <br><sub>4 images</sub></td>
-<td align="center" valign="top" width="20%"> <a href="KDE%20App%20Launcher%20Arch%20Linux%20Icons"><img src=".thumbs/KDE_App_Launcher_Arch_Linux_Icons.png" height="130"> <br><b>KDE App Launcher Arch Linux Icons</b></a> <br><sub>4 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Kinomoto%20Sakura"><img src=".thumbs/Kinomoto_Sakura.png" height="130"> <br><b>Kinomoto Sakura</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Krysten%20Ritter"><img src="Krysten%20Ritter/Krysten_Ritter_Black_Hair_Woman_Event_Tank_Top.jpg" height="130"> <br><b>Krysten Ritter</b></a> <br><sub>6 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Kuonji%20Alice"><img src="Kuonji%20Alice/Kuonji_Alice_Mahoutsukai_no_Yoru_Fanart_Penguin_Suit_Crescent_Moon_Blue_Bird.jpg" height="130"> <br><b>Kuonji Alice</b></a> <br><sub>8 images</sub></td>
@@ -59,7 +59,7 @@ Click a cover to open the folder and see all of its images.
 <td align="center" valign="top" width="20%"> <a href="Kurosawa%20Asuka"><img src="Kurosawa%20Asuka/Kurosawa_Asuka_Snake_Of_June_Monochrome_CloseUp.jpg" height="130"> <br><b>Kurosawa Asuka</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Linus%20Torvalds"><img src="Linus%20Torvalds/Linus_Torvalds_Drinking_Beer.jpg" height="130"> <br><b>Linus Torvalds</b></a> <br><sub>5 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Maetel"><img src="Maetel/Maetel_Galaxy_Express_999_Bronze_Statue_With_Tetsuro.jpg" height="130"> <br><b>Maetel</b></a> <br><sub>3 images</sub></td>
-<td align="center" valign="top" width="20%"> <a href="Maka"><img src="Maka/Maka_Albarn_Soul_Eater_Grinning_Closeup.jpg" height="130"> <br><b>Maka</b></a> <br><sub>2 images</sub></td>
+<td align="center" valign="top" width="20%"> <a href="Maka"><img src="Maka/Maka_Albarn_Soul_Eater.jpg" height="130"> <br><b>Maka</b></a> <br><sub>2 images</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"> <a href="Migurdia%20Roxy"><img src="Migurdia%20Roxy/Migurdia_Roxy_Mushoku_Tensei_Blue_Hair_Blushing_Shy_Sunset_Wet_Hair.jpg" height="130"> <br><b>Migurdia Roxy</b></a> <br><sub>6 images</sub></td>
@@ -70,9 +70,9 @@ Click a cover to open the folder and see all of its images.
 </tr>
 <tr>
 <td align="center" valign="top" width="20%"> <a href="Neco%20Arc"><img src=".thumbs/Neco_Arc.png" height="130"> <br><b>Neco Arc</b></a> <br><sub>3 images</sub></td>
+<td align="center" valign="top" width="20%"> <a href="OS-tans"><img src="OS-tans/Linux_Tan.jpg" height="130"> <br><b>OS-tans</b></a> <br><sub>4 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Osaki%20Nana"><img src="Osaki%20Nana/Nana_Osaki_NANA_Anime_Manga_Punk_Style.jpg" height="130"> <br><b>Osaki Nana</b></a> <br><sub>1 image</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Oshino%20Shinobu"><img src="Oshino%20Shinobu/Shinobu_Oshino_Monogatari_Series_MAGA_Hat.jpg" height="130"> <br><b>Oshino Shinobu</b></a> <br><sub>1 image</sub></td>
-<td align="center" valign="top" width="20%"> <a href="OS-tans"><img src="OS-tans/Linux_Tan.jpg" height="130"> <br><b>OS-tans</b></a> <br><sub>4 images</sub></td>
 <td align="center" valign="top" width="20%"> <a href="Others"><img src="Others/Alexander_The_Great_Marble_Bust.jpg" height="130"> <br><b>Others</b></a> <br><sub>63 images</sub></td>
 </tr>
 <tr>
