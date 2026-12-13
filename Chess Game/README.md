@@ -6,8 +6,8 @@
 <tr>
 <td align="center" valign="top" width="25%"> <a href="Maria_Manakova_Chess_Game.jpg"><img src="Maria_Manakova_Chess_Game.jpg" height="150"></a> <br><sub>Maria Manakova Chess Game</sub></td>
 <td align="center" valign="top" width="25%"> <a href="Nana_Alexandria_Chess_Young_Game.jpg"><img src="Nana_Alexandria_Chess_Young_Game.jpg" height="150"></a> <br><sub>Nana Alexandria Chess Young Game</sub></td>
-<td align="center" valign="top" width="25%"> <a href="Woman_Chess_Player_Argentina_Jersey.jpg"><img src="Woman_Chess_Player_Argentina_Jersey.jpg" height="150"></a> <br><sub>Woman Chess Player Argentina Jersey</sub></td>
 <td align="center" valign="top" width="25%"> <a href="Woman_Chess_Player_Argentina_Jersey_Glasses.jpg"><img src="Woman_Chess_Player_Argentina_Jersey_Glasses.jpg" height="150"></a> <br><sub>Woman Chess Player Argentina Jersey Glasses</sub></td>
+<td align="center" valign="top" width="25%"> <a href="Woman_Chess_Player_Argentina_Jersey.jpg"><img src="Woman_Chess_Player_Argentina_Jersey.jpg" height="150"></a> <br><sub>Woman Chess Player Argentina Jersey</sub></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"> <a href="Woman_Chess_Player_Glasses_Chin_On_Hands.jpg"><img src="Woman_Chess_Player_Glasses_Chin_On_Hands.jpg" height="150"></a> <br><sub>Woman Chess Player Glasses Chin On Hands</sub></td>
